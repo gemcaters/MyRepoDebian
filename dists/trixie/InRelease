@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: QILK LINUX
+Label: QILK LINUX
+Suite: trixie
+Codename: trixie
+Date: Wed, 16 Dec 2026 12:07:20 UTC
+Architectures: amd64
+Components: main
+Description: QILK LINUX Debian Package Repository
+MD5Sum:
+ 1158b05d625ce51cf4a16a9eeb780ea2 439 main/binary-amd64/Packages
+ b42c1bc9a7335e3eafe65d9ccb3dab6d 337 main/binary-amd64/Packages.gz
+ 9020fbff80e1197d5ab8069dce0e1afb 139 main/binary-amd64/Release
+SHA1:
+ 0d36b6da78c9743a2b00992c9b141e535e3fb7b6 439 main/binary-amd64/Packages
+ cecc13cab1cbb1b8050dcc8f596c86011b242b5a 337 main/binary-amd64/Packages.gz
+ 10f89d1b9df1d4335f70a0796533f9bb5982d5be 139 main/binary-amd64/Release
+SHA256:
+ de455e50f8fa960fa834b30542a9e479221fb2b8180ee321f04c6a907397e8ac 439 main/binary-amd64/Packages
+ 1ac2c830dd222bbf5ad3d943c361858d769a70d59977d19c7b041bd10d20c01a 337 main/binary-amd64/Packages.gz
+ b264f7d242376f1087fd68cce69e0777186627b26731b9e7bde48d170237856f 139 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE4+6JWtXMv9h6z1a1czVcIcGCfNYFAmsifwMACgkQczVcIcGC
+fNa/1hAAkdOi/IDcFmlQj82crgzOTxoBDvx4SJznS/tzsWKlSq6BE+jkxhbgI+Eo
+M2LTfHkJVfWWi7FD85/6MEjXsTYvAK14Mlpz/2XwmFeOgvoPoFgaLdoSqvCE7CiR
+d/+qOdKtvG9kJ5zFvgTq+PSFfwJkwb9Ljwr1ewjC418dNeUOUCOI7QeTaOYWkUZC
+xEenSZ/WhQj5O0UGnClPiP91jCmwNKhGHROwBWHvxdRZTD7zQNSCpdYRGu1CK1Sk
+42ZyDAsF/OoQpfjyTnFqxvY0pNAGYdYHFpf79F6S9cznT21MrM8xQvmaPZp1bneR
+0QqAcbuifBVXELxVZtFeUHcucLy+0ztJROhqqKktKLRiNE4Uq6Oo6JjrYEPZQVpk
+exqvZnjto/HJ9g7kCTqSuw001GKuzdrQ9E6WUPQBlXrEtVadOWkgbo/V1aBtn+eV
+xvLShuSE3/R9mt+qptPyfr1WAHJ1T/aKykN4UolNE756q3rxRYR074UM58KH6Hf5
+f3dzu/AxpovcW5WtqJuWy9nXOhSMUfcsX6ygrIXC4RJVK3ayHzSlW/hvsJ5TPRjN
+7Os2Axm3JfTxrZVSqSTNxnCookevUq2F3GIbWS9mRkjKnNXhtKMMjrXUGViJTV3F
+Vv77hmgZbbuTDtDP7UmS/EzJxBfJVO8MYStG1yZWizpuXCdI0jo=
+=L1us
+-----END PGP SIGNATURE-----
