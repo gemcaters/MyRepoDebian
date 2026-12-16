@@ -1,0 +1,8 @@
+Package: knd
+Version: 0.1.0
+Architecture: amd64
+Maintainer: QILK LINUX
+Depends: libc6
+Section: utils
+Priority: optional
+Description: Kill and Destroy: remove a path, killing what holds it

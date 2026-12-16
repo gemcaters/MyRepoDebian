@@ -1,3 +1,31 @@
+Package: knd
+Version: 0.1.0
+Architecture: amd64
+Maintainer: QILK LINUX
+Depends: libc6
+Priority: optional
+Section: utils
+Filename: pool/main/k/knd/knd_0.1.0_amd64.deb
+Size: 244492
+SHA256: 78f7a79583e81e738896b7e13cc0d79a1e71d4042e79cd2cb999d67897dc87fb
+SHA1: 56870d4d797db18d16f763a7f08771ae4534bff8
+MD5sum: 55d47e05b59f8a1ed5c5f33dee651ffa
+Description: Kill and Destroy: remove a path, killing what holds it
+
+Package: rem
+Version: 0.1.0
+Architecture: amd64
+Maintainer: QILK LINUX
+Depends: libc6
+Priority: optional
+Section: utils
+Filename: pool/main/r/rem/rem_0.1.0_amd64.deb
+Size: 353240
+SHA256: 63a524e4e1ca167f096d9e6f1d309f0c1b55b6c910bb70cd2c44136e88e3fb02
+SHA1: 29c244b2f7615a88911b66f4609bacbe76a0c5f1
+MD5sum: bfde6d48fdb8893032201b17f8bb14ad
+Description: Recoverable delete with trashbin and permanent wipe
+
 Package: zipper
 Version: 0.1.0
 Architecture: amd64
