@@ -1,0 +1,14 @@
+Package: zipper
+Version: 0.1.0
+Architecture: amd64
+Maintainer: QILK LINUX
+Priority: optional
+Section: utils
+Filename: pool/main/z/zipper/zipper_0.1.0_amd64.deb
+Size: 1265344
+SHA256: 2753a7caa4fd18151dc90855ae481966fb4d72db503f2518cfcade207b7b3c08
+SHA1: f8a10f5d374e6a9682b7b291c19e28bf986cb67b
+MD5sum: 96ab178331c3ecceb4db74631283caeb
+Description: Zipper - Rust archive utility
+ A multi-format archive compression and extraction utility.
+

@@ -1,0 +1,6 @@
+Archive: trixie
+Component: main
+Origin: QILK LINUX
+Label: QILK LINUX
+Architecture: amd64
+Description: QILK LINUX Debian Package Repository

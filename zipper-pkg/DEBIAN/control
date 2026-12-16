@@ -1,0 +1,8 @@
+Package: zipper
+Version: 0.1.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: QILK LINUX
+Description: Zipper - Rust archive utility
+ A multi-format archive compression and extraction utility.
