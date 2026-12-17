@@ -48,10 +48,10 @@ Depends: libc6, dpkg, gpgv, gzip, xz-utils, debian-archive-keyring
 Priority: optional
 Section: admin
 Filename: pool/main/s/slik/slik_1.1.1_amd64.deb
-Size: 1091472
-SHA256: bbc13d255b8b1e326dba755003da8b802b0aa1112269f9ea989b4b1397864335
-SHA1: 1776ea1afde75b1bfd4c17174cde7b2b83606ad7
-MD5sum: c24ff2ec587708ba5f79b17c5e760f1e
+Size: 1055920
+SHA256: 3e9e192b408cdfc67223a8d92a8b24f0dc70e5759164c976b725007ffb21dd0c
+SHA1: f3caa5e0d80afb6ae6485bcdece10df8a536b8ec
+MD5sum: a456d1c8ed638a86bc9aade55d4767cc
 Description: slik - package manager for Debian repositories
 
 Package: zipper
