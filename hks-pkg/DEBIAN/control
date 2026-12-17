@@ -1,0 +1,8 @@
+Package: hks
+Version: 0.1.0
+Section: admin
+Priority: optional
+Architecture: amd64
+Maintainer: QILK LINUX
+Depends: libc6
+Description: HKS - hotkey daemon (Hotkey Slik)
