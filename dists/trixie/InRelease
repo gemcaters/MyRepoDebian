@@ -5,35 +5,35 @@ Origin: QILK LINUX
 Label: QILK LINUX
 Suite: trixie
 Codename: trixie
-Date: Thu, 17 Dec 2026 09:58:15 UTC
+Date: Thu, 17 Dec 2026 10:00:14 UTC
 Architectures: amd64
 Components: main
 Description: QILK LINUX Debian Package Repository
 MD5Sum:
- 44c62b2e51220d8953d39e5f0288d421 2099 main/binary-amd64/Packages
- 2337bad6ede4e7e28386015967f40da2 981 main/binary-amd64/Packages.gz
+ 7dc002b4f7a370f516b51843066196b6 2099 main/binary-amd64/Packages
+ f220a91f8bf01cbb9e42f789ef783726 978 main/binary-amd64/Packages.gz
  9020fbff80e1197d5ab8069dce0e1afb 139 main/binary-amd64/Release
 SHA1:
- b61d86d788413290c90698edc32a989ac8c3142f 2099 main/binary-amd64/Packages
- 15292d2bbdd664e26bd8670a9bbcfd476643dc46 981 main/binary-amd64/Packages.gz
+ 2f14771110c40882b3dc9e9ffc991a38e00cbe35 2099 main/binary-amd64/Packages
+ 19d3b55220cc1d01c6cd9853bb82a633e83fd471 978 main/binary-amd64/Packages.gz
  10f89d1b9df1d4335f70a0796533f9bb5982d5be 139 main/binary-amd64/Release
 SHA256:
- e0fe2a1be9117ef0766e00c8b678bbe520588bd9d2b4207c1c3e5b7df8300bfe 2099 main/binary-amd64/Packages
- b316dae25a0ff82c7eab1242c9bc6da423f8705368f7913d2ec8f6ad10b60456 981 main/binary-amd64/Packages.gz
+ f474ea794d9a67607243910ae95ddc22c8e26419746968431ede0705b8d75f1b 2099 main/binary-amd64/Packages
+ e835c619d74e17390eab52841820cd4b7461dd464d1070307871393dec385779 978 main/binary-amd64/Packages.gz
  b264f7d242376f1087fd68cce69e0777186627b26731b9e7bde48d170237856f 139 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE4+6JWtXMv9h6z1a1czVcIcGCfNYFAmsjsjcACgkQczVcIcGC
-fNYkyQ/8D5rlNaN9ryiQi1jkwh2XKXfzRrFGPv1WbrDtfxlLKUle0VNNLBt7OTIp
-XsIuqE1HtEBhm29gxWMWI4j2ct3bc7mmpspRVzhFy3AiFNFhuuEXEjBP5kiY3dhX
-FOB5heH4l3lUShI7b2cRl1j3vOzFYX9rdhFMULChFf6jan7ntcZspndeNh8BSCtI
-MwcG+LMMB3cseK3MuODm965Pqn4RVb0XTP5aBs4GD7yz66DmOc8ZPVfUme3Quw7n
-nSf1WbZ+fBm0fh5Rw4FVe+M2P8zDbKVmQ3p1GbxfW9S3PKxRhBhr5xLNKqj65BXB
-9fivAlToatCRf2d8lCbPUnEhcpuCvqCWIuhwiozradFkAdVUHMpFR2pIDMYlcJvh
-+h0aP7TmJ7uZiDEFtTLw8f8WqobT0hPjuZRRTY0PKiA/n/ieHS7u4GwEV/bRhyF9
-9RlTmOwMSFjUhfpO+NW3I3k5i793krxYVJ7LqlP2TvVhKPAFye3w1GP3V0ctMJCI
-5azCJdtkCpj1xKvMX6eGp3RBNlUHvVv44hrXMSSMy0eq1cMvIihkvVj4NTf8igTd
-xnzReEeUMMWtLcJ8KOa6wD2GnOugrHKmT0Ot0a4cwd4V+wye39Yq1SDLVO79mnSx
-QoU/O4wPY5B9PPuLdix9jGWJqD4p7tFrUlC+4FM9qXolWdKJdFk=
-=YUyD
+iQIzBAEBCgAdFiEE4+6JWtXMv9h6z1a1czVcIcGCfNYFAmsjsq4ACgkQczVcIcGC
+fNZkKxAAqHj+I5lDbEzai4pGptLtIV4JqU05YGWGh0UPihvsz47tWTy6xa+T1hwN
+MLTJOCm4YeSKNEkSpsG9XGxg9Tw/LAxY3A6HwOiFI9IRNJ9qxixEpCcfUiYxK6UC
+9hsqtxATM9wXdhhGkj8n7kG9ChKXbY15jL4kbF/7MlZqDITl89KWdLj0mROSgkID
+73maBcfukxscfxaruGjWFpbY2jcdvJNkZKHMxhK4uu6SUYWmdDYM9/wbXk/GTYW6
+2L5S30GJlrtkS70xrewy6t+F02QB4XsjtJUByAWjvtdoLKoYjC9mGXE1tGHH/UbD
+s1MUqKiH+3ZyAlLzdcWYZnw+2y+PyGJCz566lxQjU63FcPYCYCBRrUz4jdVW2xMb
+jH5qUbG5jNXJra4Wxy8nwhwWddTOnv6MA2k/PyeNckX2XuLJYtiewFzyRLlThumR
+leCdzOwVplUXhyic8aAYnqFxv5eUCZrcmszO1QHeOIM3GWMlhrYg5SVdymCJKTfo
+jgg7BELMfy4uEWOfPo56BBLiBnyv5jNEm48UpUE5AGKJ1xVm5+jiEk4Ad2e+4Aqs
+7+m7LJ4IHVbGQ3GsDw0wxCba6y5kG2yjLRqHZO8MbpWPbYVvfj2RKLSjV/IvCSd+
+B+1GzmQFaqGJhqiS/ztPfFkLnEsc6LdATjkqrpCgVdk0BUmHlS8=
+=OMEK
 -----END PGP SIGNATURE-----

@@ -41,17 +41,17 @@ MD5sum: bfde6d48fdb8893032201b17f8bb14ad
 Description: Recoverable delete with trashbin and permanent wipe
 
 Package: slik
-Version: 1.0.0
+Version: 1.1.0
 Architecture: amd64
 Maintainer: QILK LINUX
 Depends: libc6, dpkg, gpgv, gzip, xz-utils, debian-archive-keyring
 Priority: optional
 Section: admin
-Filename: pool/main/s/slik/slik_1.0.0_amd64.deb
-Size: 1087468
-SHA256: e96cd234aa495bf7e468f7945643a815adf636f9a7f2019e9dd97c1c1c6171ac
-SHA1: 36bfcecf54e6f63bb971f8e4619c7993d95410a5
-MD5sum: fc523169dccdf3851a660c6c89a7e102
+Filename: pool/main/s/slik/slik_1.1.0_amd64.deb
+Size: 1088616
+SHA256: 9856b26402b241a3def3cca5ab4af614182f6dc68666d046059f08e0fc9fbbf2
+SHA1: 4e2d9332ce4ae2ad1311c411e3676b7341648544
+MD5sum: c3cbc78c90948aec91b69516a6f382ab
 Description: slik - package manager for Debian repositories
 
 Package: zipper
