@@ -63,10 +63,10 @@ Homepage: https://vlang.io/
 Priority: optional
 Section: devel
 Filename: pool/main/v/vlang/vlang_0.5.3_amd64.deb
-Size: 36474472
-SHA256: dacdaf61a46ca89060b37e05f8417d0734f8c0c56f58b1dbe6ca6fae2f36452e
-SHA1: 5ab8d4227a643e917a619ed0961f8c10dbb385c0
-MD5sum: d4e8246b6c8100806e7f25077f45e745
+Size: 36472552
+SHA256: 03f14fcc0bbf5b67424f85e092d498625b8ca0b6e8d78f01af2035cef7dc15c3
+SHA1: 2927c2523ac3005d267fc3a648c255c3a1bae1a5
+MD5sum: 09f379afe3bdae6c23faccdc73d70006
 Description: V programming language compiler
  V is a fast, simple, and safe programming language.
  Originally created by Alexander Medvednikov.
