@@ -71,6 +71,22 @@ Description: V programming language compiler
  V is a fast, simple, and safe programming language.
  Originally created by Alexander Medvednikov.
 
+Package: zig
+Version: 0.17.1
+Architecture: amd64
+Maintainer: QILK LINUX
+Depends: libc6
+Homepage: https://ziglang.org/
+Priority: optional
+Section: devel
+Filename: pool/main/z/zig/zig_0.17.1_amd64.deb
+Size: 60237084
+SHA256: 0a1e1221b0058ef5e8e46b1c72d304da06a88b80d0c6f595679df9092439f4d4
+SHA1: 814937b026548be54d2feb0db6c1ac8dda1a8482
+MD5sum: 7e241aac6ea3130d5ebc3bd7fae3781e
+Description: Zig programming language
+ Zig is a general-purpose programming language and toolchain.
+
 Package: zipper
 Version: 0.1.0
 Architecture: amd64
