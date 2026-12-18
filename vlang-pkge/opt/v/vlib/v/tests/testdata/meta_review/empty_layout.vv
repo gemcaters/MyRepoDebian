@@ -1,9 +1,0 @@
-module main
-
-struct Empty {}
-
-const evaluated_size = $comptime(sizeof(Empty)) // meta-error
-
-fn main() {
-	assert evaluated_size == sizeof(Empty)
-}

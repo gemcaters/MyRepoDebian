@@ -1,3 +1,0 @@
-module helper
-fn deep() i32 { return 41 }
-pub fn step() i32 { return deep() + 1 }

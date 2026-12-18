@@ -1,8 +1,0 @@
-Package: rem
-Version: 0.1.0
-Architecture: amd64
-Maintainer: QILK LINUX
-Depends: libc6
-Section: utils
-Priority: optional
-Description: Recoverable delete with trashbin and permanent wipe

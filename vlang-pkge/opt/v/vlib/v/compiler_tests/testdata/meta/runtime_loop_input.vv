@@ -1,7 +1,0 @@
-module main
-
-fn main() {
-	for value in [7, 8] {
-		println($comptime(value + 1)) // meta-error
-	}
-}

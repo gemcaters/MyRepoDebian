@@ -1,9 +1,0 @@
-module main
-
-import sample
-
-const value = $comptime(sample.PrivateData{value: 1}) // meta-error
-
-fn main() {
-	println(value.read())
-}

@@ -1,3 +1,0 @@
-module main
-fn pair() (voidptr, bool) { return voidptr(0), nil }
-fn main() { _, _ = pair() }
