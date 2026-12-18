@@ -5,35 +5,35 @@ Origin: QILK LINUX
 Label: QILK LINUX
 Suite: trixie
 Codename: trixie
-Date: Thu, 17 Dec 2026 10:50:29 UTC
+Date: Fri, 18 Dec 2026 10:40:42 UTC
 Architectures: amd64
 Components: main
 Description: QILK LINUX Debian Package Repository
 MD5Sum:
- 09557c5d7af3a1ee8e2c3b3e5a9d5c96 2099 main/binary-amd64/Packages
- 8b1bc0bebed50b1ee7fe968f9675fd45 982 main/binary-amd64/Packages.gz
+ c4767e3cd0909412fd880e91227c53f2 2620 main/binary-amd64/Packages
+ 78b46bf3c700ab6b586ad6bd0e338ce3 1203 main/binary-amd64/Packages.gz
  9020fbff80e1197d5ab8069dce0e1afb 139 main/binary-amd64/Release
 SHA1:
- 6175b2cf6cb5c59757bce34aeb7a1cf2268d449f 2099 main/binary-amd64/Packages
- bb5694ac54e6b0532153a4b189843c0b52fcfa64 982 main/binary-amd64/Packages.gz
+ 3dc07438a14b5a735fc15462baf4442aa6912e9b 2620 main/binary-amd64/Packages
+ 6849c094538409b0f09a70f001f2134189face5d 1203 main/binary-amd64/Packages.gz
  10f89d1b9df1d4335f70a0796533f9bb5982d5be 139 main/binary-amd64/Release
 SHA256:
- 3c0fb35f9ab03c9b08b7e7feb6b49b297422b07b71bcd6f06de8693eb2680ad8 2099 main/binary-amd64/Packages
- 330f77615323a37962652aa3b1a133fd8d25a815acbf50c5daaad7b7f070ee6a 982 main/binary-amd64/Packages.gz
+ 7e65198fff2939be7c8e0b8393eafdb53105bf1d0de8a4a79021aac0018d7f02 2620 main/binary-amd64/Packages
+ 3d04c777ebeb943237afa649694adccf0ba5138873d7fa531482cf4a9c5b2ddb 1203 main/binary-amd64/Packages.gz
  b264f7d242376f1087fd68cce69e0777186627b26731b9e7bde48d170237856f 139 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE4+6JWtXMv9h6z1a1czVcIcGCfNYFAmsjvokACgkQczVcIcGC
-fNbJ6RAAvz6ZXSkmYNpIEOng3xn64oME5WIva54m0/q2eBgcuc4nzBvx1BiREfva
-Re4VSKGIq80G/1kd5AVKp9JWyKBISFaJKi7XfIkXEfKGpK/qgVWxL/7Au0oslyoN
-ZPouKDKbJ9oKPlW6T/NaSFNpcX7Az94V0kvV4y+aDBv6nTsSeLuchit1YDYpP3KL
-4MujDIN3BOK7acCgv8aiFH84UFxvA44QhH/qv96j1sFr+IGoqFyLUpC0uj4Sq7m7
-UXuy5YPy+YgOat+CW+JXe+cP9ASEOVqlUjubqg4knyIJLo/mQK3omZ2FsDl2Fzc0
-jfhXZyxVrBH0fIgERRbY8hAO8RbKEDglZH1PTPGgDuzEKTQ9pJpT7xaUDk7tv/PS
-HgpFF0Z9C8RI+LBonMF6l+0gKE41quX1RZmfx5XhCr/5Q6JoW3vUNRnbN8EKyrlK
-hciGmynOhHZOlble2ajwmYWLPqvh9w+rBrnU+xGFm/IpHBGcRUNwZl9T8ouOGI4Z
-8rE6e3mHpejPquxujCaMTMOi7JGETp7d68cz+Qxc9Gonk5j2NdTeAXCboYZU1jhQ
-wCnDA9Bx9VjVbbbmQDts4loFa+SyQQLPUAlDRXCrt+tavLzvFQWwavWUm0bdDOdh
-gtr1FAYwPdvFx6C6lX/KM4zYCu0+pkainmRyahCQYHQPXa56j8g=
-=PDAT
+iQIzBAEBCgAdFiEE4+6JWtXMv9h6z1a1czVcIcGCfNYFAmslDbQACgkQczVcIcGC
+fNY1QxAAm8RCx3rCPx3m+8uEYfEa+XPn/LJKzSKk5gUlCrezko9g474w55wS1fWb
+g1bHvAIdRKXrmtMUjtPuWXOWY42S8d7EQ2INBn2UQzEU0KImiAB/kJp9+BL1BozV
+bsdJCHXJ+GfG179wBkHpm+/Yqv+AbMv3FiYoW2ZRkxaRjwjVol0m3jiihCkx880q
+9LvuU2Y31xajHdm+4/NbwaBT2hDq1U11EFtOR8lMRFMJZAIXRCBbGVRgcPbLtNY/
+VGs1YVor9mS6uxon09+xr/mYT5a+o4r5yfiki2OBMbpMzc9z5baiWNcGWXwhPcJG
+zX6oPTDKpVyiWSPfTOHZ2jcOWSz+H5v0ic9lSMrB6sMgckcZimzCiadDZd04gJ2D
+SHn8UoKEl//RUi0Y8O16SN3qjq7XJ3TvXxQ7JKPKHzWJ1anUloiXRQqJwfFoRlh8
+F+LHSUYSPDil9DGGayEj/PkIndHVc6WbYET29AoxMdJ5FaXYMjrvTwKlumqx5nrj
+aDSouaHsYA/+VGSleHQ97T4PO12a72rV1wfeD2w6FWXV8Au26VRrKZ9lRhS22hcw
+430/ZgWGcAoKw2TV8fYRNZkmfJcZ5VXj+sjLbqjBnNtdd4dhQHo0fpku4bDP3yVF
+PsQgyDvygNZ2iuYsRsZ1UBzJrz+nr880PqJX/Xm73dFgpmlPiRA=
+=l15F
 -----END PGP SIGNATURE-----

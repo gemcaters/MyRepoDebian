@@ -41,18 +41,35 @@ MD5sum: bfde6d48fdb8893032201b17f8bb14ad
 Description: Recoverable delete with trashbin and permanent wipe
 
 Package: slik
-Version: 1.1.1
+Version: 2.0.0
 Architecture: amd64
 Maintainer: QILK LINUX
 Depends: libc6, dpkg, gpgv, gzip, xz-utils, debian-archive-keyring
 Priority: optional
 Section: admin
-Filename: pool/main/s/slik/slik_1.1.1_amd64.deb
-Size: 1055920
-SHA256: 3e9e192b408cdfc67223a8d92a8b24f0dc70e5759164c976b725007ffb21dd0c
-SHA1: f3caa5e0d80afb6ae6485bcdece10df8a536b8ec
-MD5sum: a456d1c8ed638a86bc9aade55d4767cc
+Filename: pool/main/s/slik/slik_2.0.0_amd64.deb
+Size: 1184208
+SHA256: ed8ae4335f0986ba7f5d38ed6c51680d980b8b0dfe53d33c361740d3b0930465
+SHA1: 74fa99feb3fb849574c0bdfef4faf6b0c859a14b
+MD5sum: 4513c286b58491660e085a6ffa434ceb
 Description: slik - package manager for Debian repositories
+
+Package: vlang
+Version: 0.5.3
+Architecture: amd64
+Maintainer: QILK LINUX
+Depends: libc6
+Homepage: https://vlang.io/
+Priority: optional
+Section: devel
+Filename: pool/main/v/vlang/vlang_0.5.3_amd64.deb
+Size: 36474472
+SHA256: dacdaf61a46ca89060b37e05f8417d0734f8c0c56f58b1dbe6ca6fae2f36452e
+SHA1: 5ab8d4227a643e917a619ed0961f8c10dbb385c0
+MD5sum: d4e8246b6c8100806e7f25077f45e745
+Description: V programming language compiler
+ V is a fast, simple, and safe programming language.
+ Originally created by Alexander Medvednikov.
 
 Package: zipper
 Version: 0.1.0
