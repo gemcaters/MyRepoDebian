@@ -81,9 +81,9 @@ Priority: optional
 Section: devel
 Filename: pool/main/z/zig/zig_0.17.1_amd64.deb
 Size: 60237084
-SHA256: 0a1e1221b0058ef5e8e46b1c72d304da06a88b80d0c6f595679df9092439f4d4
-SHA1: 814937b026548be54d2feb0db6c1ac8dda1a8482
-MD5sum: 7e241aac6ea3130d5ebc3bd7fae3781e
+SHA256: 420b61f6a0263d393da7d7d0f80f8c664deefd20d4c937f18ba8c91e8a79504b
+SHA1: a26db627958723aa3cd8169461fbf2faaed61538
+MD5sum: 760f60d86a78b79c6c3e225ce42c4f46
 Description: Zig programming language
  Zig is a general-purpose programming language and toolchain.
 
