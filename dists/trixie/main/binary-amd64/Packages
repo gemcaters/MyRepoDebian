@@ -12,20 +12,6 @@ SHA1: af65b0db74279ec2c882dad0903780c9e29547cb
 MD5sum: 77caf30718891ff66f93fd60c5fdd968
 Description: A faster, multi-threaded alternative to cp
 
-Package: hks
-Version: 0.1.0
-Architecture: amd64
-Maintainer: QILK LINUX
-Depends: libc6
-Priority: optional
-Section: admin
-Filename: pool/main/h/hks/hks_0.1.0_amd64.deb
-Size: 398208
-SHA256: 46e3ddd7a21920217c550a1fed13f3a30c5ffcc16b6a69c2e36d0426aa786db7
-SHA1: 82f05b82d7be872fe9bf5577e3098163d02a46a2
-MD5sum: 477229b8bef2a88226aa05ab932c6a5a
-Description: HKS - hotkey daemon (Hotkey Slik)
-
 Package: knd
 Version: 0.1.0
 Architecture: amd64
