@@ -40,6 +40,34 @@ SHA1: 56870d4d797db18d16f763a7f08771ae4534bff8
 MD5sum: 55d47e05b59f8a1ed5c5f33dee651ffa
 Description: Kill and Destroy: remove a path, killing what holds it
 
+Package: mangowm
+Version: 0.19.18
+Architecture: amd64
+Maintainer: Gemcaters <gemcaters@gmail.com>
+Depends: mangowm-deps (= 0.19.18), libatomic1, libblkid1, libbrotli1, libbz2-1.0, libc6, libcairo2, libcap2, libcjson1, libdatrie1, libdisplay-info2, libegl1, libevdev2, libexpat1, libffi8, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgles2, libglib2.0-0t64, libglvnd0, libgraphite2-3, libgudev-1.0-0, libharfbuzz0b, libinput10, libliftoff0, libmount1, libmtdev1t64, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpng16-16t64, libseat1, libselinux1, libsystemd0, libthai0, libudev1, libwacom9, libwayland-client0, libwayland-server0, libx11-6, libxau6, libxcb1, libxcb-composite0, libxcb-errors0, libxcb-ewmh2, libxcb-icccm4, libxcb-randr0, libxcb-render0, libxcb-res0, libxcb-shm0, libxcb-xfixes0, libxdmcp6, libxext6, libxkbcommon0, libxrender1, zlib1g
+Priority: optional
+Section: x11
+Filename: pool/main/m/mangowm/mangowm_0.19.18_amd64.deb
+Size: 1425540
+SHA256: 25d3b8962a312ca015d3a7051f61716d46d91a7110eaa874e51388e8cd5518e1
+SHA1: 2cdff46058c2c3fc6a7d668ea6f86b8d94bc617e
+MD5sum: 17f379b207a950676544436c8a64a0d5
+Description: mangowm Wayland compositor
+
+Package: mangowm-deps
+Version: 0.19.18
+Architecture: amd64
+Maintainer: Gemcaters <gemcaters@gmail.com>
+Depends: libatomic1, libc6, libcap2, libdisplay-info2, libegl1, libevdev2, libexpat1, libffi8, libgbm1, libgles2, libglib2.0-0t64, libglvnd0, libgudev-1.0-0, libinput10, libliftoff0, libmtdev1t64, libpcre2-8-0, libseat1, libsystemd0, libudev1, libwacom9, libwayland-client0, libwayland-server0, libxau6, libxcb1, libxcb-composite0, libxcb-errors0, libxcb-ewmh2, libxcb-icccm4, libxcb-render0, libxcb-res0, libxcb-xfixes0, libxdmcp6, libxkbcommon0, libegl-mesa0, libgl1-mesa-dri, xwayland, hwdata
+Priority: optional
+Section: x11
+Filename: pool/main/m/mangowm-deps/mangowm-deps_0.19.18_amd64.deb
+Size: 3111896
+SHA256: a472c7d96f5e9364d1f587582992ccb4a273661b0be98ddb2b41e3d93776b3ae
+SHA1: f3282b42e97f24460b3e37af9a92a0d23fc7ed58
+MD5sum: 68a86f244ce568148d0fa34bc1e1a580
+Description: Private libdrm, pixman, wlroots and scenefx for mangowm
+
 Package: rem
 Version: 0.1.0
 Architecture: amd64

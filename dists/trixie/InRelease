@@ -5,35 +5,35 @@ Origin: QILK LINUX
 Label: QILK LINUX
 Suite: trixie
 Codename: trixie
-Date: Sat, 19 Dec 2026 02:52:29 UTC
+Date: Sat, 19 Dec 2026 13:14:01 UTC
 Architectures: amd64
 Components: main
 Description: QILK LINUX Debian Package Repository
 MD5Sum:
- 29cc821a838926660e77774662f82442 3504 main/binary-amd64/Packages
- 8372c37ec4727b1c35023e9ac103537e 1527 main/binary-amd64/Packages.gz
+ 94bc4b83a58f3394425850212fc7d1f3 5639 main/binary-amd64/Packages
+ 55ead51de9eb2fcf1f7c60d0e691a889 2270 main/binary-amd64/Packages.gz
  9020fbff80e1197d5ab8069dce0e1afb 139 main/binary-amd64/Release
 SHA1:
- 3a60a5e93e6a44f4186aacd5fb1f729d5dbf975c 3504 main/binary-amd64/Packages
- 7d22294df48850c94385a32ee72c31efc4083229 1527 main/binary-amd64/Packages.gz
+ deb55055463cf8f107f217aa55140de0a3607e7d 5639 main/binary-amd64/Packages
+ 3ecbf7541c672ced50c8bf5413e9dea11045650c 2270 main/binary-amd64/Packages.gz
  10f89d1b9df1d4335f70a0796533f9bb5982d5be 139 main/binary-amd64/Release
 SHA256:
- 4845067f3133c20ae39b5c0721e59d2291e1ea60bdcb566da63d662025a0ebb6 3504 main/binary-amd64/Packages
- 69f9c59d421c433c4f35776632eeba492f63ac1e226f0c13629c430c746b5f4b 1527 main/binary-amd64/Packages.gz
+ 130204686f71d92703b1edb9474d32caf1419b48077b204917adf5432c993995 5639 main/binary-amd64/Packages
+ a581e1bf468b1058cc431738c7089373af349f724c34b7c8dd215b989bf4694e 2270 main/binary-amd64/Packages.gz
  b264f7d242376f1087fd68cce69e0777186627b26731b9e7bde48d170237856f 139 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE4+6JWtXMv9h6z1a1czVcIcGCfNYFAmsl8YAACgkQczVcIcGC
-fNYaBg/8CCI1l058hwTkY7APRKv89wODwfVvPo7HzvkN44f9X83y6UFO3EVN28Mf
-D0NT4WneWklAxZtbcoLtBuqpeazyqLUzbST6ikAEvUDyRufk4UPcJAwNrjybvdcg
-yX81+39M6hpy7nWeTfeC+m49fmCu9rFTqMXZQ0h47CVvtcuXCT1p3pObuxDoHYby
-bc/Gm4jSTQOR7qlQkkidJeP0CUxXlYgAx1n5Q7U6OauC/sH5we1CNVTGooWCVkuB
-gg2mRvkrcc+T+QKiJzjRSW0Xm22gMsworNslSJ1KOzvKXhi2xwSBgY/88N++YyCx
-X/mNbnezOgjkwMYKVM10LTTxJJG2DjzSXFZXEEq6yALFVBkbx9CHskslq3PNV5lN
-oZWiDCJIHQo6sBNX8ka7XbGZRtwPIflzZP4Iydryn/2Z2R229No2TixQt7usxDyf
-SSr36/vb4zwIeccdIZw+BUYhkIq11gaf8kqQbd4a/Uoat1agUN+QJDfCjq43wuHg
-YVtBsFgyZUzhrksXrmJqiMPksJ/8BHhE9KeBUBbfDeNvm+M5Suw3J4ru/6r7bCGG
-wxUgY+Ije3+djqciZr5pzWGdFrVH8xzSS8DJ5LGb+7gnTWmtoxoINNnAwOAIFphd
-FbAjA2IK80uPK/VbEjNtQGwtpTUQGfWWgIN+ulZFZpW6HqSg1pc=
-=jk2b
+iQIzBAEBCgAdFiEE4+6JWtXMv9h6z1a1czVcIcGCfNYFAmsmgzEACgkQczVcIcGC
+fNY/WxAAtkDzaJDT9VoANxT3jAoU8xHc6vKKfR67vfRnRd9P04Ij6Z71B9Cvjbxp
+XnW6WAnJi8+X22DzcOZP2l80k547Z185fkzfwKjghWGuCPiL8qrmDq0B09ysXeI3
+ca+LOit90vsZ5fsaq7otbIs//iqIDq2XBPzl7oy9OC3egr1lLMwmCNvbSEtD/1QB
+uu9dBG/rM21RoGT73zTLrW+zuw2fg8niatWLkg3km82OqAB6ZsatktJHIyFiHwWg
+CqGHUCbbbI/J6XseKR7bbzWrBrQGKVMQA9TwQeNf73nbolnJVksd2HnLUovJXcnV
+6TKUS0rStuQu/O4RvalH5Y6jh/o3xAEM5UcJkqbPiVcWCPguJqwKXjCcIiqeC5ch
+24cD0nzP9cQlwEsjs6JF+jEEXUzC3UNAbriXiLpbi5SwR2qZSrFzLdes9eV0I9fs
+iS+59BjAgpSpmBnndke+0K3ybLEpTxa9jUPYj99AE0aIEhf6qr+w/HCi/EbSbWZT
+SsASCiEp11rvWA+nz5CSfYHjnSMmWIyuMdsPTiHnJo/i8SrVM22Cm+SSRliZX+1f
+1e8RNaYXn2G7hS5EWoZSslLJZfruYSkCKf7l5QS1+bwO8QNtDsadiy4IBx7qmUAm
+L8tQXHC6CMKMHU9iRA9xYj5/tVIXdNuLvuk9F9d5n5uRQne8rwg=
+=jbhH
 -----END PGP SIGNATURE-----
