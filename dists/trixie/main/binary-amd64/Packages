@@ -1,3 +1,17 @@
+Package: copyit
+Version: 0.1.0
+Architecture: amd64
+Maintainer: QILK LINUX
+Depends: libc6
+Priority: optional
+Section: utils
+Filename: pool/main/c/copyit/copyit_0.1.0_amd64.deb
+Size: 181664
+SHA256: 1bcda799404fbcf9ed1ef6c17445ff510193fd3fe74cd647037f1e62ad3c880f
+SHA1: c1f505c3a321db3eaa2a7fe9dc8f0005ae14d5b1
+MD5sum: 25bdd306828940c2aba4438395f3b8fb
+Description: A faster, multi-threaded alternative to cp
+
 Package: hks
 Version: 0.1.0
 Architecture: amd64
