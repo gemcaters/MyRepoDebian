@@ -1,0 +1,10 @@
+copyit 1.15.0
+hks 0.1.0
+knd 0.1.0
+mangowm 0.19.18
+mangowm-deps 0.19.18
+rem 0.1.0
+slik 2.0.0
+vlang 0.5.3
+zig 0.17.1
+zipper 0.1.0
